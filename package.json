@@ -15,7 +15,7 @@
     "author": "Ayyaz Zafar",
     "license": "MIT",
     "dependencies": {
-        "googleapis": "^42.0.0"
+        "googleapis": "^171.4.0"
     },
     "homepage": "https://github.com/ayyazzafar/gmail-tester"
 }
